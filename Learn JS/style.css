@@ -1,4 +1,4 @@
-*{
+/* *{
     padding: 0;
     margin: 0;
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
@@ -9,21 +9,44 @@
 html,body{
     width: 100%;
     height: 100%;
-}
+} */
 
 
-#main{
+/* #main{
     width: 100%;
     height: 100%;
     background-color: #222;
     display: flex;
     align-items: center;
     justify-content: center;
-}
+} */
 
-h1{
+/* h1{
     color: #555;
     font-size: 10rem;
     font-weight: 400;
     user-select: none;
+} */
+
+
+.a{
+    background-color: aqua;
+    height: 80%;
+    width: 20%;
+}
+
+.b{
+    background-color: rgb(69, 55, 145);
+    height: 70%;
+    width: 40%;
+}
+
+.c{
+    background-color: rgb(128, 57, 128);
+    width: 60%;
+}
+
+.btn{
+    background-color: rgb(3, 60, 60);
+    width: 80%;
 }

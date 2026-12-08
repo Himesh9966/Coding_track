@@ -32,14 +32,14 @@ window.addEventListener("keydown", function(dets){
      h1.textContent = dets.key;
 })
 
-let al = document.querySelector("ul")
+let ua = document.querySelector("ul")
 
 ul.addEventListener("click", function(){
      alert("CLICKED");
 })
 
 
-let bl = document.querySelector("ul")
+let ud = document.querySelector("ul")
 
 ul.addEventListener("click", function(dets){
      console.log(dets.target);
@@ -48,5 +48,15 @@ ul.addEventListener("click", function(dets){
 let ul = document.querySelector("ul")
 
 ul.addEventListener("click", function(dets){
-     dets.target.style.textDecoration = "line-through";
+     dets.target.style.textDecoration = "line-through"
+})
+
+
+let a = document.querySelector(".a");
+let b = document.querySelector(".b");
+let c = document.querySelector(".c");
+let btn = document.querySelector("button");
+
+btn.addEventListener("click", function(){
+     console.log("button clicked")
 })
