@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f7fb">
+    <title>Download Progress Tracker</title>
+    <link rel="stylesheet" href="setimer.css">
+</head>
+<body>
+    <main class="tracker" aria-labelledby="page-title">
+        <div class="file-icon" aria-hidden="true">↓</div>
+        <h1 id="page-title">Downloading your file</h1>
+        <p class="file-name">project-files.zip · 48.2 MB</p>
+
+        <div class="progress-heading">
+            <span id="status" aria-live="polite">Ready to download</span>
+            <span id="percentage">0%</span>
+        </div>
+        <div
+            class="progress-track"
+            id="progress-track"
+            role="progressbar"
+            aria-label="Download progress"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+        >
+            <div id="progress-bar"></div>
+        </div>
+        <div class="details">
+            <span id="downloaded">0 MB of 48.2 MB</span>
+            <span id="time-remaining">About 10 seconds left</span>
+        </div>
+
+        <div class="actions">
+            <button id="start-pause" type="button">Start download</button>
+            <button id="reset" type="button" disabled>Reset</button>
+        </div>
+    </main>
+<script src="setimer.js"></script>
+</body>
+</html>
